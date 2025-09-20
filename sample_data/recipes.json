@@ -1,0 +1,55 @@
+[
+  {
+    "title": "Spicy Tomato Pasta",
+    "description": "A quick and spicy pasta tossed in a rich tomato sauce with fresh basil.",
+    "ingredients": [
+      "200g penne pasta",
+      "2 cups crushed tomatoes",
+      "2 cloves garlic",
+      "1 tsp chili flakes",
+      "Salt to taste",
+      "Fresh basil"
+    ],
+    "steps": [
+      "Cook pasta as per packet instructions",
+      "In a pan saut\u00e9 garlic, add crushed tomatoes and chili flakes",
+      "Simmer for 10 minutes, add salt and basil",
+      "Toss pasta in sauce and serve"
+    ],
+    "image": "sample_images/spicy_tomato_pasta.svg"
+  },
+  {
+    "title": "Creamy Mushroom Soup",
+    "description": "Comforting creamy mushroom soup perfect for cold evenings.",
+    "ingredients": [
+      "200g mushrooms",
+      "1 onion",
+      "2 cups vegetable stock",
+      "100ml cream",
+      "Salt and pepper"
+    ],
+    "steps": [
+      "Saut\u00e9 onions and mushrooms",
+      "Add stock and simmer 15 minutes",
+      "Blend until smooth, add cream and season to taste"
+    ],
+    "image": "sample_images/creamy_mushroom_soup.svg"
+  },
+  {
+    "title": "Fresh Avocado Toast",
+    "description": "Simple and healthy avocado toast with lemon and chili flakes.",
+    "ingredients": [
+      "2 slices bread",
+      "1 ripe avocado",
+      "1/2 lemon",
+      "Chili flakes",
+      "Salt"
+    ],
+    "steps": [
+      "Toast bread",
+      "Mash avocado with lemon and salt",
+      "Spread on toast and sprinkle chili flakes"
+    ],
+    "image": "sample_images/avocado_toast.svg"
+  }
+]
